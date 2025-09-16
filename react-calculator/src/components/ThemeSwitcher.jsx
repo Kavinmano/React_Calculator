@@ -1,0 +1,30 @@
+import React from 'react'
+import { ThemeButton } from '../styled/Theme.style'
+
+export default function ThemeSwitcher(props) {
+  return (
+    <section className='themes'>
+      <p>THEME</p>
+      <nav className='theme-toggle'>
+        <section className='theme-number'>
+          <section id='color-theme-1' className='theme-number'>
+            1
+          </section>
+
+          <section id='color-theme-2' className='theme-number'>
+            2
+          </section>
+
+          <section id='color-theme-3' className='theme-number'>
+            3
+          </section>
+          <section className ='theme-value'>
+            <ThemeButton className='theme-btn basic active' onClick={(e) => props.handleChangeTheme(e)}/>
+            <ThemeButton className='theme-btn light' onClick={(e) => props.handleChangeTheme(e)}/>
+            <ThemeButton className='theme-btn dark' onClick={(e) => props.handleChangeTheme(e)}/>
+          </section>
+        </section>
+      </nav>
+    </section>
+  )
+}
